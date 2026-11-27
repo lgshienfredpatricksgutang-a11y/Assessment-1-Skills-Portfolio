@@ -10,12 +10,10 @@ Alexa Tell Me a Joke (02-AlexaJoke.py)
 
 Student Manager (03-StudentManager.py)
 
-
 Requirements
 Python 3.8 or newer
 Tkinter (included with the standard Python installer; no extra packages needed)
 How to run
-
 Make sure the text files (randomJokes.txt and studentMarks.txt) are in the same folder as the Python scripts.
 
 Open any script in an IDE such as VS Code and run it, or use a terminal:
