@@ -59,4 +59,4 @@ FilePurpose
 
 Notes on sources and AI
 
-Where AI tools or online resources helped, this is acknowledged in the comments at the top of each Python file and next to the relevant code.
+Where AI tools or online resources helped, this is acknowledged in the comments at the top of each Python file.
