@@ -5,8 +5,12 @@ Programming Skills Portfolio
 This repository contains my solutions for the CodeLab II assessment. It includes three Tkinter GUI applications:
 
 Maths Quiz (01-MathsQuiz.py)
+
 Alexa Tell Me a Joke (02-AlexaJoke.py)
+
 Student Manager (03-StudentManager.py)
+
+
 Requirements
 Python 3.8 or newer
 Tkinter (included with the standard Python installer; no extra packages needed)
