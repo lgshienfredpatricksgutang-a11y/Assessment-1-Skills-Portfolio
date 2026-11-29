@@ -11,7 +11,6 @@ randomJokes.txt must be in the same folder as this file.
 # Prompt: "here are my exercises can you check if they fulfill the requirements at-least minimum "
 # AI-assisted parts:
 # Quit button uses root.destroy instead of root.quit
-# The joke file is found next to the script using pathlib
 # make_button helper and the colour constants (replacing repeated button styling)
 
 import tkinter as tk
