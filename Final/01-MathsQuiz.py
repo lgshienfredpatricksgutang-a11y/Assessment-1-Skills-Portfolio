@@ -2,7 +2,7 @@
 01-MathsQuiz.py - Exercise 1: Maths Quiz (Tkinter)
 10 random add/subtract questions at 3 difficulty levels.
 10 points for a correct first try, 5 points for a correct second try.
-Shows the score out of 100 and a grade at the end, then offers a replay.
+Shows the score out of 100 and a grade at the end, then offers a continue button or reply to play again.
 """
 
 # AI / sources acknowledgement
