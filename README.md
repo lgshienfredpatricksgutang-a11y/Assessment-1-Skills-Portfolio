@@ -66,7 +66,6 @@ Open any script in an IDE such as VS Code and run it, or use a terminal:
 | `studentMarks.txt` | Student data for Exercise 3 |
 | `cat-cat-math.gif` | Animated background for Exercise 1 |
 | `il_fullxfull.168587617.jpg` | Logo for Exercise 1 |
-| `cat_icon.png` | Button icon for Exercise 1 |
 | `bsu-logo-website-rebrand-2026.png` | BSU logo for Exercise 3 |
 
 ## Notes on sources and AI
