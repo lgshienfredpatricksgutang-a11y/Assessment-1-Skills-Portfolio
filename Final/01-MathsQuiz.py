@@ -11,8 +11,6 @@ Shows the score out of 100 and a grade at the end, then offers a continue button
 # AI-assisted parts:
 # randomInt now takes the difficulty as a parameter
 # isCorrect: Submit is disabled during the pause between questions (stops double scoring)
-# Enter key bound to Submit; focus set on the answer box; typo fixes
-
 
 import tkinter as tk
 import random
