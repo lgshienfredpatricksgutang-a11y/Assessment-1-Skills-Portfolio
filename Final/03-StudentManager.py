@@ -7,11 +7,6 @@ Menu items:
 3 Student with the highest total
 4 Student with the lowest total
 
-File format (studentMarks.txt):
-first line = number of students, then one line each:
-code,name,mark1,mark2,mark3,exam 
-
-e.g. 8439,Jake Hobbs,10,11,10,43
 studentMarks.txt must be in the same folder as this file.
 """
 
