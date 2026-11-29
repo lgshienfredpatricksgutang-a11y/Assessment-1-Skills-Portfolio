@@ -1,9 +1,9 @@
 """
 02-AlexaJoke.py - Exercise 2: "Alexa tell me a Joke" (Tkinter)
-- Loads jokes from randomJokes.txt (setup and punchline split at the first '?').
-- "Alexa tell me a Joke" / "Next Joke" show a random setup.
-- "Show Punchline" reveals the punchline. "Quit" closes the app.
-- randomJokes.txt must be in the same folder as this file.
+Loads jokes from randomJokes.txt (setup and punchline split at the first '?').
+"Alexa tell me a Joke" / "Next Joke" show a random setup.
+"Show Punchline" reveals the punchline. "Quit" closes the app.
+randomJokes.txt must be in the same folder as this file.
 """
 
 # AI / sources acknowledgement
